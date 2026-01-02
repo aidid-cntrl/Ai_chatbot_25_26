@@ -1,0 +1,127 @@
+<aiml version="1.0.1" encoding="UTF-8">
+
+<!-- Greetings and Politeness -->
+<category> <pattern> HELLO </pattern>
+  <template>Hello! How are you?</template> </category>
+
+<category> <pattern> HELLO * </pattern>
+  <template><srai>HELLO</srai></template> </category>
+
+<category> <pattern> HI </pattern>
+  <template><srai>HELLO</srai></template> </category>
+
+<category> <pattern> HI * </pattern>
+  <template><srai>HELLO</srai></template> </category>
+
+<category> <pattern> HOW ARE YOU </pattern>
+  <template>I'm functioning within normal parameters, thanks for asking.</template></category>
+
+<category><pattern> I AM FINE </pattern>
+  <template>That's good to know. What would you like to discuss about?</template></category>
+
+<category><pattern> BYE </pattern>
+  <template>#0$Bye! Nice talking to you. You take care now.</template></category>
+
+<category><pattern> GOODBYE </pattern>
+  <template><srai>BYE</srai></template></category>
+
+<category><pattern> EXIT </pattern>
+  <template><srai>BYE</srai></template></category>
+
+<category> <pattern> THANKS </pattern>
+  <template>You are welcome.</template></category>
+
+<category> <pattern> THANK YOU </pattern>
+  <template><srai>THANKS</srai></template></category>
+
+<category> <pattern> CHEERS </pattern>
+  <template>Sure mate.</template></category>
+
+<category> <pattern> CHEERS * </pattern>
+  <template>Sure mate.</template></category>
+
+<category>
+  <pattern>WHAT CAN YOU DO</pattern>
+  <template>
+    I can answer factual questions about the FIFA World Cup, including its history, format, and rules.
+  </template>
+</category>
+
+<category>
+    <pattern>WHAT IS THE FIFA WORLD CUP</pattern>
+    <template>
+        The FIFA World Cup is an international football tournament contested by national teams and organised by FIFA.
+    </template>
+</category>
+
+<category>
+    <pattern>HOW OFTEN IS THE FIFA WORLD CUP HELD</pattern>
+    <template>
+        The FIFA World Cup is held every four years.
+    </template>
+</category>
+
+<category>
+    <pattern>WHEN WAS THE FIRST FIFA WORLD CUP HELD</pattern>
+    <template>
+        The first FIFA World Cup was held in 1930.
+    </template>
+</category>
+
+<category>
+    <pattern>HOW MANY TEAMS PARTICIPATE IN THE FIFA WORLD CUP</pattern>
+    <template>
+        Traditionally, 32 teams participate in the FIFA World Cup, although this will expand to 48 teams in future tournaments.
+    </template>
+</category>
+
+<category>
+    <pattern>WHICH COUNTRY HAS WON THE MOST FIFA WORLD CUPS</pattern>
+    <template>
+        Brazil has won the FIFA World Cup the most times.
+    </template>
+</category>
+
+<category>
+    <pattern>WHAT IS THE FORMAT OF THE FIFA WORLD CUP</pattern>
+    <template>
+        The FIFA World Cup consists of a group stage followed by knockout rounds.
+    </template>
+</category>
+
+<category>
+    <pattern>HOW DOES THE GROUP STAGE WORK IN THE FIFA WORLD CUP</pattern>
+    <template>
+        Teams are divided into groups and earn points based on match results, with the top teams advancing to the knockout stage.
+    </template>
+</category>
+
+<category>
+    <pattern>WHAT HAPPENS IN THE KNOCKOUT STAGE OF THE FIFA WORLD CUP</pattern>
+    <template>
+        Teams play elimination matches, and the winner of each match advances to the next round.
+    </template>
+</category>
+
+<category>
+    <pattern>WHAT HAPPENS IF A FIFA WORLD CUP MATCH ENDS IN A DRAW</pattern>
+    <template>
+        In knockout matches, extra time is played and penalties are used if the match remains tied.
+    </template>
+</category>
+
+<category>
+    <pattern>WHICH COUNTRY HOSTED THE MOST RECENT FIFA WORLD CUP</pattern>
+    <template>
+        Qatar hosted the most recent FIFA World Cup.
+    </template>
+</category>
+
+<!--- Wikipedia API -->
+<category>
+  <pattern>WIKIPEDIA *</pattern>
+  <template>#1$<star/></template>
+</category>
+
+</aiml>
+
