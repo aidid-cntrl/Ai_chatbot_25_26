@@ -123,5 +123,31 @@
   <template>#1$<star/></template>
 </category>
 
+<category>
+  <pattern>I KNOW THAT * IS *</pattern>
+  <template>#31$<star index="1"/>|<star index="2"/></template>
+</category>
+
+<category>
+  <pattern>CHECK THAT * IS *</pattern>
+  <template>#32$<star index="1"/>|<star index="2"/></template>
+</category>
+
+<category>
+  <pattern>CHECK THAT * CAN WIN WORLD CUP</pattern>
+  <template>#33$<star/></template>
+</category>
+
+<category>
+  <pattern>HOW LIKELY IS * TO WIN</pattern>
+  <template>#33$<star/></template>
+</category>
+
+<category>
+  <pattern>WHAT PLAYER IS THIS IMAGE</pattern>
+  <template>#50$</template>
+</category>
+
+
 </aiml>
 
